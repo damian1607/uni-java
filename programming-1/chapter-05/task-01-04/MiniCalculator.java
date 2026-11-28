@@ -9,7 +9,7 @@ class MiniCalculator {
         System.out.print("Please enter the first number: ");
         double firstNumber = input.nextDouble();
 
-        System.out.print("Please enter the first number: ");
+        System.out.print("Please enter the second number: ");
         double secondNumber = input.nextDouble();
 
         System.out.print("Please enter the operator(+, /): ");
